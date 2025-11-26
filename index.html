@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    
+    <title>Document</title>
+  </head>
+  <body dir="rtl">
+    <div class="container">
+      <div class="header">
+        <span> تست سنجش سرعت تایپ </span>
+      </div>
+
+      <div class="top-detail">
+        <span>
+          فرآیند سنجش تایپ بدین گونه است که با شروع تایپ کاربر تایمر شروع به
+          شماره زمان می کند .!! و با تایپ هر حرف توسط کاربر مطابقت متن مکاربر با
+          متن نمایش داده شده چک می شود
+        </span>
+      </div>
+      <div class="content">
+        <h4>متن الگو</h4>
+
+        <div id="origin-text">
+                <p>The text to test</p>
+            </div><!-- #origin-text -->
+       
+                <div class="test-wrapper">
+                <textarea id="textArea" name="textarea" rows="6" placeholder=" با تایپ اولین حرف تایمر شمارش را آغاز میکند"></textarea>
+            </div><!-- .test-wrapper -->
+
+        <div class="meta">
+          <button class="reset">از نو</button>
+          <div class="timer">00:00:00</div>
+        </div>
+     
+     
+      </div>
+      
+    </div>
+    <script src="./script.js" ></script>
+  </body>
+  </html>

@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  direction: rtl;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+}
+.header {
+  background-color: darkblue;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  font-size: 40px;
+}
+.top-detail {
+  background-color: rgba(25, 99, 68, 0.481);
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  font-size: 20px;
+}
+
+.top-detail span {
+  width: 400px;
+  text-align: justify;
+}
+.content {
+  background-color: rgba(74, 79, 77, 0.481);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* عناصر از بالا چیده می‌شوند */
+  flex-direction: column;
+  height: 500px;
+  font-size: 20px;
+  gap: 10px; /* فاصله بین تمام عناصر */
+}
+.content h4 {
+  margin-top: 20px;
+  display: block;
+  text-align: right;
+  width: 300px;
+}
+.content label {
+  display: block;
+  background-color: blueviolet;
+  width: 300px;
+  height: 300;
+  text-align: left;
+  padding: 10px; /* دلخواه برای فاصله متن */
+}
+#textArea {
+  border-radius: 5px;
+  border: 6px solid rgb(80, 75, 85);
+  width: 300px;
+  height: 200px;
+  background-color: rgb(162, 170, 170);
+  padding: 10px; /* دلخواه برای فاصله متن */
+  text-align: left;
+}
+.meta {
+  display: flex;
+  flex-direction: row;
+  width: 300px;
+  align-items: center;
+  justify-content: space-between;
+}
+.timer {
+  font-size: xx-large;
+}
+.reset {
+  width: 120px;
+  height: 50px;
+  border-radius: 20px;
+  border: 2px solid green;
+}
